@@ -1,0 +1,15 @@
+export const colors = {
+  background: '#f5f5f5',
+  surface: '#ffffff',
+  primary: '#2563eb',
+  primaryDark: '#1d4ed8',
+  accent: '#22c55e',
+  textPrimary: '#0f172a',
+  textSecondary: '#475569',
+  muted: '#94a3b8',
+  border: '#e2e8f0',
+  danger: '#dc2626',
+  warning: '#f97316',
+  tagBase: '#0ea5e9',
+  tagUser: '#4ade80',
+};
